@@ -9,7 +9,7 @@ export default async function handler(req,res){
  const base64=data.split(',')[1];
  const bytes=Buffer.from(base64,'base64');
  if(bytes.length>5000000||bytes[0]!==0xff||bytes[1]!==0xd8||bytes[2]!==0xff)return res.status(400).json({error:'Invalid JPEG image'});
- const url='https://api.github.com/repos/giulio02-dev/Numero-Zero/contents/public/images/'+name;
+ const url='https://api.github.com/repos/numerozeroams/Numero-Zero/contents/public/images/'+name;
  const headers={'Authorization':'Bearer '+process.env.GITHUB_MENU_TOKEN,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'numero-zero-admin'};
  try{
   const prior=await fetch(url+'?ref=main',{headers});
