@@ -2,7 +2,7 @@ import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const bundledMenu=require('../public/content/menu.json');
 import {authenticated} from '../lib/auth.js';
-const owner='giulio02-dev',repo='Numero-Zero',path='public/content/menu.json';
+const owner='numerozeroams',repo='Numero-Zero',path='public/content/menu.json';
 const endpoint='https://api.github.com/repos/'+owner+'/'+repo+'/contents/'+path;
 const headers=()=>({'Accept':'application/vnd.github+json','Authorization':'Bearer '+process.env.GITHUB_MENU_TOKEN,'X-GitHub-Api-Version':'2022-11-28','User-Agent':'numero-zero-admin'});
 function valid(entries){return Array.isArray(entries)&&entries.length<=500&&entries.every(x=>typeof x.id==='string'&&x.id.length<=100&&typeof x.name==='string'&&x.name.length<=250&&typeof x.category==='string'&&x.category.length<=40&&['price','priceGlass','priceBottle'].every(k=>x[k]==null||(typeof x[k]==='number'&&Number.isFinite(x[k])&&x[k]>=0&&x[k]<100000))&&['description','specs'].every(k=>x[k]==null||(typeof x[k]==='object'&&['en','nl','it'].every(l=>x[k][l]==null||(typeof x[k][l]==='string'&&x[k][l].length<=1500)))));}
