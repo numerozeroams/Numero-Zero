@@ -3,17 +3,12 @@
     {
       "id": "print_starters_1",
       "category": "starters",
-      "name": "Bloemkool met puttanesca-glazuur, miso mayo, citrus gel, herb olie",
+      "name": "Cauliflower with puttanesca glaze, miso mayo, citrus gel, herb oil",
       "price": 15,
-      "description": {
-        "en": "Ciao",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Cauliflower with puttanesca glaze, miso mayo, citrus gel, herb oil",
+        "nl": "Bloemkool met puttanesca-glazuur, misomayonaise, citrusgel, kruidenolie",
+        "it": "Cavolfiore con glassa alla puttanesca, maionese al miso, gel agli agrumi, olio alle erbe"
       }
     },
     {
@@ -21,15 +16,10 @@
       "category": "starters",
       "name": "Worst, kastanjes, aardappelschuim, granaatappel",
       "price": 16,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Worst, kastanjes, aardappelschuim, granaatappel",
+        "nl": "Worst, kastanjes, aardappelschuim, granaatappel",
+        "it": "Salsiccia, castagne, schiuma di patate, melagrana"
       }
     },
     {
@@ -37,15 +27,10 @@
       "category": "starters",
       "name": "Kingfish ceviche, ravioli met koolrabi, groene appel, komkommer",
       "price": 17,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Kingfish ceviche, ravioli met koolrabi, groene appel, komkommer",
+        "nl": "Kingfish-ceviche, ravioli met koolrabi, groene appel, komkommer",
+        "it": "Ceviche di ricciola, ravioli di cavolo rapa, mela verde, cetriolo"
       }
     },
     {
@@ -53,15 +38,10 @@
       "category": "starters",
       "name": "Octopus, lardo, cime di rapa, harissa-olie, beurre blanc",
       "price": 19,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Octopus, lardo, cime di rapa, harissa-olie, beurre blanc",
+        "nl": "Octopus, lardo, cime di rapa, harissa-olie, beurre blanc",
+        "it": "Polpo, lardo, cime di rapa, olio alla harissa, beurre blanc"
       }
     },
     {
@@ -69,15 +49,10 @@
       "category": "secondi",
       "name": "Mezze maniche, shiitake carbonara",
       "price": 18,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Mezze maniche, shiitake carbonara",
+        "nl": "Mezze maniche, shiitake carbonara",
+        "it": "Mezze maniche, carbonara di shiitake"
       }
     },
     {
@@ -85,15 +60,10 @@
       "category": "secondi",
       "name": "Paccheri, kingfish boter, pijnboompittenolie, kappertjes",
       "price": 20,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Paccheri, kingfish boter, pijnboompittenolie, kappertjes",
+        "nl": "Paccheri, kingfishboter, pijnboompittenolie, kappertjes",
+        "it": "Paccheri, burro di ricciola, olio di pinoli, capperi"
       }
     },
     {
@@ -101,15 +71,10 @@
       "category": "secondi",
       "name": "Gestoofde kalfswang, aardappelpuree",
       "price": 25,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Gestoofde kalfswang, aardappelpuree",
+        "nl": "Gestoofde kalfswang, aardappelpuree",
+        "it": "Guancia di vitello brasata, purè di patate"
       }
     },
     {
@@ -117,15 +82,10 @@
       "category": "secondi",
       "name": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
       "price": 21,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
+        "nl": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
+        "it": "Fondant di sedano rapa, nocciole, beurre blanc, insalata di sedano"
       }
     },
     {
@@ -133,15 +93,10 @@
       "category": "dessert",
       "name": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
       "price": 6,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
+        "nl": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
+        "it": "Crémeux di cioccolato fondente, olio d'oliva, fleur de sel, focaccia"
       }
     },
     {
@@ -149,15 +104,10 @@
       "category": "dessert",
       "name": "Tirami-nieuw",
       "price": 11,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Tirami-nieuw",
+        "nl": "Tirami-nieuw",
+        "it": "Tirami-nuovo"
       }
     },
     {
@@ -165,15 +115,10 @@
       "category": "dessert",
       "name": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
       "price": 13,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
+        "nl": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
+        "it": "Sorbetto all'arancia rossa, zafferano, mandorle, zucca candita"
       }
     },
     {
@@ -181,15 +126,10 @@
       "category": "drinks",
       "name": "Cola, Cola Zero, Chinotto",
       "price": 4,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Cola, Cola Zero, Chinotto",
+        "nl": "Cola, Cola Zero, Chinotto",
+        "it": "Cola, Cola Zero, Chinotto"
       }
     },
     {
@@ -197,15 +137,10 @@
       "category": "drinks",
       "name": "Apple Juice",
       "price": 4,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Apple Juice",
+        "nl": "Appelsap",
+        "it": "Succo di mela"
       }
     },
     {
@@ -213,15 +148,10 @@
       "category": "drinks",
       "name": "Ice Tea",
       "price": 4,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Ice Tea",
+        "nl": "Ice Tea",
+        "it": "Ice Tea"
       }
     },
     {
@@ -229,15 +159,10 @@
       "category": "drinks",
       "name": "Sparkling water 75cl",
       "price": 6,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Sparkling water 75cl",
+        "nl": "Bruisend water 75cl",
+        "it": "Acqua frizzante 75cl"
       }
     },
     {
@@ -245,15 +170,10 @@
       "category": "drinks",
       "name": "JUN Kombucha",
       "price": 6,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "JUN Kombucha",
+        "nl": "JUN Kombucha",
+        "it": "JUN Kombucha"
       }
     },
     {
@@ -261,15 +181,10 @@
       "category": "beers",
       "name": "Local",
       "price": 4.5,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Local",
+        "nl": "Lokaal",
+        "it": "Locale"
       }
     },
     {
@@ -277,15 +192,10 @@
       "category": "beers",
       "name": "Flea Golden Ale (IT)",
       "price": 6.5,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Flea Golden Ale (IT)",
+        "nl": "Flea Golden Ale (IT)",
+        "it": "Flea Golden Ale (IT)"
       }
     },
     {
@@ -293,15 +203,10 @@
       "category": "beers",
       "name": "Flea Blanche (IT)",
       "price": 6.5,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Flea Blanche (IT)",
+        "nl": "Flea Blanche (IT)",
+        "it": "Flea Blanche (IT)"
       }
     },
     {
@@ -309,15 +214,10 @@
       "category": "beers",
       "name": "Cyclic beer farm 75cl",
       "price": 28,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Cyclic beer farm 75cl",
+        "nl": "Cyclic bierboerderij 75cl",
+        "it": "Cyclic birrificio agricolo 75cl"
       }
     },
     {
@@ -325,15 +225,10 @@
       "category": "beers",
       "name": "Alcool free",
       "price": 4,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Alcool free",
+        "nl": "Alcoholvrij",
+        "it": "Senza alcol"
       }
     },
     {
@@ -341,15 +236,10 @@
       "category": "cocktails",
       "name": "Bergamotto Spritz",
       "price": 11,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Bergamotto Spritz",
+        "nl": "Bergamotto Spritz",
+        "it": "Bergamotto Spritz"
       }
     },
     {
@@ -357,15 +247,10 @@
       "category": "cocktails",
       "name": "Negroni",
       "price": 12,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Negroni",
+        "nl": "Negroni",
+        "it": "Negroni"
       }
     },
     {
@@ -373,15 +258,10 @@
       "category": "cocktails",
       "name": "Spritz",
       "price": 11,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Spritz",
+        "nl": "Spritz",
+        "it": "Spritz"
       }
     },
     {
@@ -389,15 +269,10 @@
       "category": "cocktails",
       "name": "Americano",
       "price": 11,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Americano",
+        "nl": "Americano",
+        "it": "Americano"
       }
     },
     {
@@ -405,15 +280,10 @@
       "category": "cocktails",
       "name": "Espresso Martini",
       "price": 12,
-      "description": {
-        "en": "",
-        "nl": "",
-        "it": ""
-      },
-      "specs": {
-        "en": "",
-        "nl": "",
-        "it": ""
+      "names": {
+        "en": "Espresso Martini",
+        "nl": "Espresso Martini",
+        "it": "Espresso Martini"
       }
     },
     {
@@ -423,15 +293,10 @@
       "price": 35,
       "priceGlass": 7.5,
       "priceBottle": 35,
-      "description": {
-        "en": "An approachable, light and vibrant ruby red. Rustic earthy notes with wild forest berries and crisp acidity.",
-        "nl": "Een toegankelijke, lichte en levendige robijnrode natuurwijn. Rustieke aardse tonen met bosbessen en fijne zuren.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, mixed traditional grapes, braccia rese, Piemonte (IT), 11.5% abv",
-        "nl": "2022, gemengde druiven, braccia rese, Piemonte (IT), 11.5% alc",
-        "it": ""
+      "names": {
+        "en": "Thorc",
+        "nl": "Thorc",
+        "it": "Thorc"
       }
     },
     {
@@ -441,15 +306,10 @@
       "price": 35,
       "priceGlass": 7.5,
       "priceBottle": 35,
-      "description": {
-        "en": "Deep, rich, and naturally expressive. Sun-ripened dark plum, dark cacao spice, full-bodied with structured tannins.",
-        "nl": "Diep, vol en natuurlijk expressief. Zongerijpte pruim, zwarte cacao en specerijen, met een krachtige, gestructureerde tanninestructuur.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2020, primitivo, cantine pantun, Puglia (IT), 14.5% abv",
-        "nl": "2020, primitivo, cantine pantun, Puglia (IT), 14.5% alc",
-        "it": ""
+      "names": {
+        "en": "Pantun Rosso",
+        "nl": "Pantun Rosso",
+        "it": "Pantun Rosso"
       }
     },
     {
@@ -459,15 +319,10 @@
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
-      "description": {
-        "en": "Intense and structured. Old-vine Aglianico showcasing black cherry, wild leathery notes, and dry Mediterranean scrub.",
-        "nl": "Intens en krachtig. Gemaakt van oude Aglianico stokken met zwarte kersen, wilde leeraroma’s en gedroogde mediterrane boskruiden.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, aglianico, natalino del prete, Puglia (IT), 14% abv",
-        "nl": "2022, aglianico, natalino del prete, Puglia (IT), 14% alc",
-        "it": ""
+      "names": {
+        "en": "Sorso Antico",
+        "nl": "Sorso Antico",
+        "it": "Sorso Antico"
       }
     },
     {
@@ -476,15 +331,10 @@
       "name": "Le Canon Rouge",
       "price": 45,
       "priceBottle": 45,
-      "description": {
-        "en": "Iconic wild Syrah from legend Hirotake Ooka. Zero sulfur added. Explosive notes of violet, white and black pepper, gamey and alive.",
-        "nl": "Iconische wilde Syrah van legende Hirotake Ooka. Volkomen sulfietvrij. Explosieve tonen van viooltjes, zwarte peper, wild en springlevend.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, syrah, la grande colline, noord rhône (FR)",
-        "nl": "2022, syrah, la grande colline, noord rhône (FR)",
-        "it": ""
+      "names": {
+        "en": "Le Canon Rouge",
+        "nl": "Le Canon Rouge",
+        "it": "Le Canon Rouge"
       }
     },
     {
@@ -493,15 +343,10 @@
       "name": "Bandita",
       "price": 50,
       "priceBottle": 50,
-      "description": {
-        "en": "A bold, beautifully rebellious Barbera. Wild blackberry, bright snappy acidity, and deep yeast character from Piedmont foothills.",
-        "nl": "Een eigenzinnige, prachtige rebelse Barbera. Wilde braam, levendige fruitige zuren en een rijk gistkarakter van de heuvels in Piemonte.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2021, barbera, cascina tavijn, Piemonte (IT), 14% abv",
-        "nl": "2021, barbera, cascina tavijn, Piemonte (IT), 14% alc",
-        "it": ""
+      "names": {
+        "en": "Bandita",
+        "nl": "Bandita",
+        "it": "Bandita"
       }
     },
     {
@@ -510,15 +355,10 @@
       "name": "Concerto de Venise",
       "price": 90,
       "priceBottle": 90,
-      "description": {
-        "en": "A masterpiece from natural wine icon Jean-Pierre Robinot. Intricate forest floor, wild musk, white pepper, and exquisite persistence.",
-        "nl": "Een meesterwerk van natuurwijnicoon Jean-Pierre Robinot. Complexe tonen van bosgrond, wilde muskus, witte peper en een oneindig lange afdronk.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2020, cabernet franc / pineau d'aunis, jeanne-pierre Robinot, Loire (FR)",
-        "nl": "2020, cabernet franc / pineau d'aunis, jeanne-pierre Robinot, Loire (FR)",
-        "it": ""
+      "names": {
+        "en": "Concerto de Venise",
+        "nl": "Concerto de Venise",
+        "it": "Concerto de Venise"
       }
     },
     {
@@ -527,15 +367,10 @@
       "name": "Concerto Montreal La Nuit",
       "price": 95,
       "priceBottle": 95,
-      "description": {
-        "en": "Stunning nocturnal companion. Complex red fruit, mineral stone, graphite, and rare spices with perfect silky mouthfeel.",
-        "nl": "Een fabelachtige nachtelijke metgezel. Rijp rood fruit, minerale kiezel, grafiet en zeldzame specerijen met een zijdezacht mondgevoel.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, cabernet franc / pineau d'aunis, jeanne-pierre robinot, Loire (FR), 12.5% abv",
-        "nl": "2022, cabernet franc / pineau d'aunis, jeanne-pierre robinot, Loire (FR), 12.5% alc",
-        "it": ""
+      "names": {
+        "en": "Concerto Montreal La Nuit",
+        "nl": "Concerto Montreal La Nuit",
+        "it": "Concerto Montreal La Nuit"
       }
     },
     {
@@ -545,15 +380,10 @@
       "price": 50,
       "priceGlass": 8,
       "priceBottle": 50,
-      "description": {
-        "en": "Presented in a generous 1L local bottle. Fermented on skins, exploding with dried apricot, orange blossom, and mineral saltiness.",
-        "nl": "Geserveerd in een royale literfles. Op de schil gefermenteerd met aroma’s van gedroogde abrikoos, oranjebloesem en een minerale ziltigheid.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2020, falanghina, progetto calcarius, Puglia (IT), 12% abv",
-        "nl": "2020, falanghina, progetto calcarius, Puglia (IT), 12% alc",
-        "it": ""
+      "names": {
+        "en": "Nù Litr - Orange (1L)",
+        "nl": "Nù Litr - Orange (1L)",
+        "it": "Nù Litr - Orange (1L)"
       }
     },
     {
@@ -562,15 +392,10 @@
       "name": "Ex Alba",
       "price": 50,
       "priceBottle": 50,
-      "description": {
-        "en": "Extended skin contact Trebbiano. Dried herbs, organic honey wax, firm tannin structure and intense amber golden hue.",
-        "nl": "Verlengd schilcontact Trebbiano. Geuren van droge keukenkruiden, biologische honingwas, stevige tannines en een diepe amberkleur.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, trebbiano, podere pradarolo, Emilia Romagna (IT), 11% abv",
-        "nl": "2023, trebbiano, podere pradarolo, Emilia Romagna (IT), 11% alc",
-        "it": ""
+      "names": {
+        "en": "Ex Alba",
+        "nl": "Ex Alba",
+        "it": "Ex Alba"
       }
     },
     {
@@ -580,15 +405,10 @@
       "price": 35,
       "priceGlass": 7.5,
       "priceBottle": 35,
-      "description": {
-        "en": "Fresh, mineral, and rustic white. Bright green apple, wild daisies, yeast sediment with an authentic raw edge.",
-        "nl": "Fris, mineraal en heerlijk rustiek. Groene appel, madeliefjes, en een authentieke troebele giststructuur.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, verdeca / greco bianco, cantina pantun, Puglia (IT), 12.5% abv",
-        "nl": "2022, verdeca / greco bianco, cantina pantun, Puglia (IT), 12.5% alc",
-        "it": ""
+      "names": {
+        "en": "Pantun Bianco",
+        "nl": "Pantun Bianco",
+        "it": "Pantun Bianco"
       }
     },
     {
@@ -598,15 +418,10 @@
       "price": 35,
       "priceGlass": 7.5,
       "priceBottle": 35,
-      "description": {
-        "en": "Volcanic white grown on the slopes of Mount Vesuvius. Salty mineral smoke, preserved lemon, and structured wild acidity.",
-        "nl": "Vulkanische witte wijn van de hellingen van de Vesuvius. Ziltige minerale rook, ingelegde citroen en een mooie levendige zuurgraad.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, caprettone / falanghina, tenute matrone, Campania (IT), 12.5% abv",
-        "nl": "2022, caprettone / falanghina, tenute matrone, Campania (IT), 12.5% alc",
-        "it": ""
+      "names": {
+        "en": "'E Magliole",
+        "nl": "'E Magliole",
+        "it": "'E Magliole"
       }
     },
     {
@@ -616,15 +431,10 @@
       "price": 50,
       "priceGlass": 8,
       "priceBottle": 50,
-      "description": {
-        "en": "High-acid and high-joy chalky white. Crisp saline splash, sour granny smith apples, and absolute crushable freshness.",
-        "nl": "Kalkrijke witte wijn vol frisheid en plezier. Zilte zuren, groene appeltjes en een ultieme doordrinkbaarheid.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2020, bombino bianco, progetto calcarius, Puglia (IT), 11% abv",
-        "nl": "2020, bombino bianco, progetto calcarius, Puglia (IT), 11% alc",
-        "it": ""
+      "names": {
+        "en": "Nù Litr - White (1L)",
+        "nl": "Nù Litr - Wit (1L)",
+        "it": "Nù Litr - Bianco (1L)"
       }
     },
     {
@@ -633,15 +443,10 @@
       "name": "Derthona",
       "price": 50,
       "priceBottle": 50,
-      "description": {
-        "en": "Rich, honeyed yet bone-dry Piedmontese Timorasso. Almond husk, gasoline mineral spark, yellow ripe peach, and great ageability.",
-        "nl": "Rijke, honingzoete doch kurkdroge Timorasso uit Piemonte. Amandelschil, mineralen, rijpe gele perzik en groot bewaarpotentieel.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, timorasso, valli unite, Piemonte (IT), 13% abv",
-        "nl": "2022, timorasso, valli unite, Piemonte (IT), 13% alc",
-        "it": ""
+      "names": {
+        "en": "Derthona",
+        "nl": "Derthona",
+        "it": "Derthona"
       }
     },
     {
@@ -650,15 +455,10 @@
       "name": "Chakra Essenza",
       "price": 65,
       "priceBottle": 65,
-      "description": {
-        "en": "The pure essence of wild limestone soils. Scent of jasmine flowers, white thyme leaves, marine ocean breeze, and long balanced finish.",
-        "nl": "De pure essentie van de wilde kalksteengronden in Puglia. Parfum van jasmijn, tijm, zilte zeebries en een lang gebalanceerde finale.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, verdeca, giovanni aiello, Puglia (IT), 12% abv",
-        "nl": "2023, verdeca, giovanni aiello, Puglia (IT), 12% alc",
-        "it": ""
+      "names": {
+        "en": "Chakra Essenza",
+        "nl": "Chakra Essenza",
+        "it": "Chakra Essenza"
       }
     },
     {
@@ -667,15 +467,10 @@
       "name": "Cuvée Bistrologie",
       "price": 85,
       "priceBottle": 85,
-      "description": {
-        "en": "World-famous Chenin Blanc. Wild natural yeast, damp cellars, ripe golden quince, pear skin, buzzing with electric natural energy.",
-        "nl": "Wereldberoemde Chenin Blanc. Wilde natuurlijke gisten, rijpe kweepeer, perenschil, zinderend van elektrische energie.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, chenin blanc, jean-pierre robinot, Loire (FR), 11.5% abv",
-        "nl": "2023, chenin blanc, jean-pierre robinot, Loire (FR), 11.5% alc",
-        "it": ""
+      "names": {
+        "en": "Cuvée Bistrologie",
+        "nl": "Cuvée Bistrologie",
+        "it": "Cuvée Bistrologie"
       }
     },
     {
@@ -684,15 +479,10 @@
       "name": "Charme",
       "price": 95,
       "priceBottle": 95,
-      "description": {
-        "en": "Exquisite single vineyard cuvée. Highly complex limestone-driven Chenin. Crystallized ginger, baked apples, immense depth and class.",
-        "nl": "Elegante single vineyard cuvée. Zeer complexe Chenin Blanc gevormd door kalksteen. Gekonfijte gember, gebakken appel, enorme diepgang.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, chenin blanc, jean-pierre robinot, Loire (FR), 11.5% abv",
-        "nl": "2023, chenin blanc, jean-pierre robinot, Loire (FR), 11.5% alc",
-        "it": ""
+      "names": {
+        "en": "Charme",
+        "nl": "Charme",
+        "it": "Charme"
       }
     },
     {
@@ -702,15 +492,10 @@
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
-      "description": {
-        "en": "Slightly sparkling \"Pet-Nat\" capturing the Sicilian sunshine. Yeasty brioche crust, citrus peel, dry and refreshing fizz.",
-        "nl": "Licht bruisende \"Pet-Nat\" boordevol Siciliaanse zonneschijn. Tonen van brioche, citrusolie en een verfrissende, droge mousse.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, cataratto / chardonnay, agricola virà, Sicily (IT), 11.5% abv",
-        "nl": "2023, cataratto / chardonnay, agricola virà, Sicily (IT), 11.5% alc",
-        "it": ""
+      "names": {
+        "en": "Ancestrale",
+        "nl": "Ancestrale",
+        "it": "Ancestrale"
       }
     },
     {
@@ -719,15 +504,10 @@
       "name": "Chakra Blu",
       "price": 50,
       "priceBottle": 50,
-      "description": {
-        "en": "Elegant metodo ancestrale sparkling. White flowers, salt crystals, delicate persistent micro-bubbles from clay-limestone soils.",
-        "nl": "Elegante metodo ancestrale bubbel. Met jasmijnbloemen, zeezoutkristallen en een verfijnde, aanhoudende bubbel.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, verdeca, giovanni aiello, Puglia (IT), 12% abv",
-        "nl": "2022, verdeca, giovanni aiello, Puglia (IT), 12% alc",
-        "it": ""
+      "names": {
+        "en": "Chakra Blu",
+        "nl": "Chakra Blu",
+        "it": "Chakra Blu"
       }
     },
     {
@@ -737,15 +517,10 @@
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
-      "description": {
-        "en": "Deep copper reddish rosé. Packed with strawberry leaves, pink peppercorns, sour red cherries, and dry gastronomic herbal note.",
-        "nl": "Diepe koper-roze rosé. Smaakt naar aardbeienblad, roze peperkorrels, zure kersen en een heerlijke, droge gastronomische kruidnagel-afdronk.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2022, barbera / dolcetto / cortese, valli unite, Piemonte (IT), 14% abv",
-        "nl": "2022, barbera / dolcetto / cortese, valli unite, Piemonte (IT), 14% alc",
-        "it": ""
+      "names": {
+        "en": "Rosatea",
+        "nl": "Rosatea",
+        "it": "Rosatea"
       }
     },
     {
@@ -754,15 +529,10 @@
       "name": "Vin Rosé",
       "price": 45,
       "priceBottle": 45,
-      "description": {
-        "en": "Revered natural estate in Loire Valley. Silky wild redcurrant, pink grapefruit zest, elegant structure and superb food friendliness.",
-        "nl": "Gewaardeerd natuurwijn domein uit de Loire. Zijdezachte wilde rode bessen, roze grapefruit en sublieme gastronomische veelzijdigheid.",
-        "it": ""
-      },
-      "specs": {
-        "en": "2023, côt / gamay / pineau d'aunis, clos du tue-boeuf, loire (FR), 11.58% abv",
-        "nl": "2023, côt / gamay / pineau d'aunis, clos du tue-boeuf, loire (FR), 11.58% alc",
-        "it": ""
+      "names": {
+        "en": "Vin Rosé",
+        "nl": "Vin Rosé",
+        "it": "Vin Rosé"
       }
     }
   ]
