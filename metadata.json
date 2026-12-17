@@ -1,0 +1,6 @@
+{
+  "name": "Numero Zero - Italian Bistrot",
+  "description": "A stylish, modern, and interactive website for Numero Zero, an authentic Italian Bistrot in Amsterdam, featuring interactive menus, wabi-sabi storytelling, and reservation hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
