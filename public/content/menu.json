@@ -295,245 +295,245 @@
       "priceBottle": 38,
       "names": {
         "en": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CON.)",
-        "nl": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)",
-        "it": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)"
+        "nl": "Colle dei Grillai, 2022, Catine Carpentiere (CON.)",
+        "it": "Colle dei Grillai, 2022, Catine Carpentiere (CON.)"
       }
     },
     {
       "id": "pantun_rosso",
       "category": "red",
-      "name": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAt.)",
+      "name": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAT.)",
       "price": 38,
       "priceGlass": 8,
       "priceBottle": 38,
       "names": {
-        "en": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAt.)",
-        "nl": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)",
-        "it": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)"
+        "en": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAT.)",
+        "nl": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAT.)",
+        "it": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAT.)"
       }
     },
     {
       "id": "sorso_antico",
       "category": "red",
-      "name": "Sorso Antico, 2022, aglianico, natalino del prete (Nat.)",
+      "name": "Sorso Antico, 2022, Aglianico, Natalino Del Prete (NAT.)",
       "price": 42,
       "priceGlass": 8.5,
       "priceBottle": 42,
       "names": {
-        "en": "Sorso Antico, 2022, aglianico, natalino del prete (Nat.)",
-        "nl": "Sorso Antico, 2022, aglianico, natalino del prete (Natur.)",
-        "it": "Sorso Antico, 2022, aglianico, natalino del prete (Natur.)"
+        "en": "Sorso Antico, 2022, Aglianico, Natalino Del Prete (NAT.)",
+        "nl": "Sorso Antico, 2022, Aglianico, Natalino Del Prete (NAT.)",
+        "it": "Sorso Antico, 2022, Aglianico, Natalino Del Prete (NAT.)"
       }
     },
     {
       "id": "le_canon_rouge",
       "category": "red",
-      "name": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (nat.)",
+      "name": "Le Canon Rouge, 2022, greanche/syrah, La grande colline (NAT.)",
       "price": 45,
       "priceBottle": 45,
       "names": {
-        "en": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (nat.)",
-        "nl": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (natur.)",
-        "it": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (natur.)"
+        "en": "Le Canon Rouge, 2022, greanche/syrah, La grande colline (NAT.)",
+        "nl": "Le Canon Rouge, 2022, greanche/syrah, La grande colline (NAT.)",
+        "it": "Le Canon Rouge, 2022, greanche/syrah, La grande colline (NAT.)"
       }
     },
     {
       "id": "bandita",
       "category": "red",
-      "name": "girotondo, 2023, san giovese, I forestieri (nat.)",
+      "name": "Girotondo, 2023, San giovese, I Forestieri (NAT.)",
       "price": 40,
       "priceBottle": 40,
       "names": {
-        "en": "girotondo, 2023, san giovese, I forestieri (nat.)",
-        "nl": "girotondo, 2023, san giovese, I forestieri (natur.)",
-        "it": "girotondo, 2023, san giovese, I forestieri (natur.)"
+        "en": "Girotondo, 2023, San giovese, I Forestieri (NAT.)",
+        "nl": "Girotondo, 2023, San giovese, I Forestieri (NAT.)",
+        "it": "Girotondo, 2023, San giovese, I Forestieri (NAT.)"
       },
       "priceGlass": 8
     },
     {
       "id": "concerto_de_venise",
       "category": "red",
-      "name": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot (nat.)",
+      "name": "Concerto de Venise, 2020, Cabernet franc, Jean-Pierre Robinot (NAT.)",
       "price": 90,
       "priceBottle": 90,
       "names": {
-        "en": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot (nat.)",
-        "nl": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot",
-        "it": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot"
+        "en": "Concerto de Venise, 2020, Cabernet franc, Jean-Pierre Robinot (NAT.)",
+        "nl": "Concerto de Venise, 2020, Cabernet franc, Jean-Pierre Robinot (NAT.)",
+        "it": "Concerto de Venise, 2020, Cabernet franc, Jean-Pierre Robinot (NAT.)"
       }
     },
     {
       "id": "concerto_montreal",
       "category": "red",
-      "name": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot (nat)",
+      "name": "Concerto Montreal La Nuit, 2022, Cabernet franc, Jean-Pierre Robinot (NAT.)",
       "price": 95,
       "priceBottle": 95,
       "names": {
-        "en": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot (nat)",
-        "nl": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot",
-        "it": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot"
+        "en": "Concerto Montreal La Nuit, 2022, Cabernet franc, Jean-Pierre Robinot (NAT.)",
+        "nl": "Concerto Montreal La Nuit, 2022, Cabernet franc, Jean-Pierre Robinot (NAT.)",
+        "it": "Concerto Montreal La Nuit, 2022, Cabernet franc, Jean-Pierre Robinot (NAT.)"
       }
     },
     {
       "id": "nu_litr_orange",
       "category": "orange",
-      "name": "ribolla gialla, 2019, villa rubini (nat.)",
+      "name": "Ribolla Gialla, 2019, Villa Rubini (NAT.)",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "ribolla gialla, 2019, villa rubini (nat.)",
-        "nl": "ribolla gialla, 2019, villa rubini (nat.)",
-        "it": "ribolla gialla, 2019, villa rubini (nat.)"
+        "en": "Ribolla Gialla, 2019, Villa Rubini (NAT.)",
+        "nl": "Ribolla Gialla, 2019, Villa Rubini (NAT.)",
+        "it": "Ribolla Gialla, 2019, Villa Rubini (NAT.)"
       }
     },
     {
       "id": "ex_alba",
       "category": "orange",
-      "name": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
+      "name": "Ex Alba, 2023, Trebbiano, Podere Pradarolo (NAT.)",
       "price": 50,
       "priceBottle": 50,
       "names": {
-        "en": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
-        "nl": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
-        "it": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)"
+        "en": "Ex Alba, 2023, Trebbiano, Podere Pradarolo (NAT.)",
+        "nl": "Ex Alba, 2023, Trebbiano, Podere Pradarolo (NAT.)",
+        "it": "Ex Alba, 2023, Trebbiano, Podere Pradarolo (NAT.)"
       }
     },
     {
       "id": "pantun_bianco",
       "category": "white",
-      "name": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
-      "price": 35,
-      "priceGlass": 7.5,
-      "priceBottle": 35,
+      "name": "Pantun Bianco, 2022, Verdeca/Greco bianco, Cantine Pantun (NAT.)",
+      "price": 38,
+      "priceGlass": 8,
+      "priceBottle": 38,
       "names": {
-        "en": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
-        "nl": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
-        "it": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)"
+        "en": "Pantun Bianco, 2022, Verdeca/Greco bianco, Cantine Pantun (NAT.)",
+        "nl": "Pantun Bianco, 2022, Verdeca/Greco bianco, Cantine Pantun (NAT.)",
+        "it": "Pantun Bianco, 2022, Verdeca/Greco bianco, Cantine Pantun (NAT.)"
       }
     },
     {
       "id": "emagliole",
       "category": "white",
-      "name": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
+      "name": "Adrio, 2025, Trebbiano d'Abruzzo, Contucci Ponno (CON.)",
       "price": 37.5,
       "priceGlass": 7.5,
       "priceBottle": 37.5,
       "names": {
-        "en": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
-        "nl": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
-        "it": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)"
+        "en": "Adrio, 2025, Trebbiano d'Abruzzo, Contucci Ponno (CON.)",
+        "nl": "Adrio, 2025, Trebbiano d'Abruzzo, Contucci Ponno (CON.)",
+        "it": "Adrio, 2025, Trebbiano d'Abruzzo, Contucci Ponno (CON.)"
       }
     },
     {
       "id": "nu_litr_white",
       "category": "white",
-      "name": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
+      "name": "Come d'incanto, Blanc de noir, Cantine Carpentiere (CON.)",
       "price": 42,
       "priceGlass": 8.5,
       "priceBottle": 42,
       "names": {
-        "en": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
-        "nl": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
-        "it": "Come d'incanto, blanc de noir, cantine carpentiere (con.)"
+        "en": "Come d'incanto, Blanc de noir, Cantine Carpentiere (CON.)",
+        "nl": "Come d'incanto, Blanc de noir, Cantine Carpentiere (CON.)",
+        "it": "Come d'incanto, Blanc de noir, Cantine Carpentiere (CON.)"
       }
     },
     {
       "id": "derthona",
       "category": "white",
-      "name": "Derthona, 2022, timorasso, valli unite (nat.)",
+      "name": "Derthona, 2022, timorasso, valli unite (NAT.)",
       "price": 51,
       "priceBottle": 51,
       "names": {
-        "en": "Derthona, 2022, timorasso, valli unite (nat.)",
-        "nl": "Derthona, 2022, timorasso, valli unite (nat.)",
-        "it": "Derthona, 2022, timorasso, valli unite (nat.)"
+        "en": "Derthona, 2022, timorasso, valli unite (NAT.)",
+        "nl": "Derthona, 2022, timorasso, valli unite (NAT.)",
+        "it": "Derthona, 2022, timorasso, valli unite (NAT.)"
       }
     },
     {
       "id": "chakra_essenza",
       "category": "white",
-      "name": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
+      "name": "Solfare, 2024, Grillo/Cataratto, Giuseppe Cipolla (NAT.)",
       "price": 62,
       "priceBottle": 62,
       "names": {
-        "en": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
-        "nl": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
-        "it": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)"
+        "en": "Solfare, 2024, Grillo/Cataratto, Giuseppe Cipolla (NAT.)",
+        "nl": "Solfare, 2024, Grillo/Cataratto, Giuseppe Cipolla (NAT.)",
+        "it": "Solfare, 2024, Grillo/Cataratto, Giuseppe Cipolla (NAT.)"
       }
     },
     {
       "id": "cuvee_bistrologie",
       "category": "white",
-      "name": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
+      "name": "Lumiere de Silex, 2023, chenin blanc, Jean-Pierre Robinot (NAT.)",
       "price": 85,
       "priceBottle": 85,
       "names": {
-        "en": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
-        "nl": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
-        "it": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)"
+        "en": "Lumiere de Silex, 2023, chenin blanc, Jean-Pierre Robinot (NAT.)",
+        "nl": "Lumiere de Silex, 2023, chenin blanc, Jean-Pierre Robinot (NAT.)",
+        "it": "Lumiere de Silex, 2023, chenin blanc, Jean-Pierre Robinot (NAT.)"
       }
     },
     {
       "id": "charme",
       "category": "white",
-      "name": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
+      "name": "Charme, 2022, chenin blanc, Jean-Pierre Robinot (NAT.)",
       "price": 85,
       "priceBottle": 85,
       "names": {
-        "en": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
-        "nl": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
-        "it": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)"
+        "en": "Charme, 2022, chenin blanc, Jean-Pierre Robinot (NAT.)",
+        "nl": "Charme, 2022, chenin blanc, Jean-Pierre Robinot (NAT.)",
+        "it": "Charme, 2022, chenin blanc, Jean-Pierre Robinot (NAT.)"
       }
     },
     {
       "id": "ancestrale",
       "category": "sparkling",
-      "name": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
+      "name": "Filari Ginevra, 2024, Glera, Alberto Lot (NAT.)",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
-        "nl": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
-        "it": "Filari Ginevra, 2024, glera, alberto lot (nat.)"
+        "en": "Filari Ginevra, 2024, Glera, Alberto Lot (NAT.)",
+        "nl": "Filari Ginevra, 2024, Glera, Alberto Lot (NAT.)",
+        "it": "Filari Ginevra, 2024, Glera, Alberto Lot (NAT.)"
       }
     },
     {
       "id": "chakra_blu",
       "category": "sparkling",
-      "name": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
+      "name": "Sansannée metodo classico, Pinot nero/chardonnay,  Marcalberto (CON.)",
       "price": 75,
       "priceBottle": 75,
       "names": {
-        "en": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
-        "nl": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
-        "it": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)"
+        "en": "Sansannée metodo classico, Pinot nero/chardonnay,  Marcalberto (CON.)",
+        "nl": "Sansannée metodo classico, Pinot nero/chardonnay,  Marcalberto (CON.)",
+        "it": "Sansannée metodo classico, Pinot nero/chardonnay,  Marcalberto (CON.)"
       }
     },
     {
       "id": "rosatea",
       "category": "rose",
-      "name": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
+      "name": "Ramato sauvage, 2024, Pinot grigio, Villa Rubini (NAT.)",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
-        "nl": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
-        "it": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)"
+        "en": "Ramato sauvage, 2024, Pinot grigio, Villa Rubini (NAT.)",
+        "nl": "Ramato sauvage, 2024, Pinot grigio, Villa Rubini (NAT.)",
+        "it": "Ramato sauvage, 2024, Pinot grigio, Villa Rubini (NAT.)"
       }
     },
     {
       "id": "vin_rose",
       "category": "rose",
-      "name": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
+      "name": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, Clos du Tue-boeuf (NAT.)",
       "price": 45,
       "priceBottle": 45,
       "names": {
-        "en": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
-        "nl": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
-        "it": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)"
+        "en": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, Clos du Tue-boeuf (NAT.)",
+        "nl": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, Clos du Tue-boeuf (NAT.)",
+        "it": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, Clos du Tue-boeuf (NAT.)"
       }
     },
     {
