@@ -289,12 +289,12 @@
     {
       "id": "thorc",
       "category": "red",
-      "name": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CONV.)",
+      "name": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CON.)",
       "price": 38,
       "priceGlass": 8,
       "priceBottle": 38,
       "names": {
-        "en": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CONV.)",
+        "en": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CON.)",
         "nl": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)",
         "it": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)"
       }
@@ -302,12 +302,12 @@
     {
       "id": "pantun_rosso",
       "category": "red",
-      "name": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NATUR.)",
+      "name": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAt.)",
       "price": 38,
       "priceGlass": 8,
       "priceBottle": 38,
       "names": {
-        "en": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NATUR.)",
+        "en": "Pantun Rosso, 2020, Primitivo, Cantine Pantun (NAt.)",
         "nl": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)",
         "it": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)"
       }
@@ -315,224 +315,225 @@
     {
       "id": "sorso_antico",
       "category": "red",
-      "name": "Sorso Antico, 2022",
-      "price": 40,
-      "priceGlass": 8,
-      "priceBottle": 40,
+      "name": "Sorso Antico, 2022, aglianico, natalino del prete (Nat.)",
+      "price": 42,
+      "priceGlass": 8.5,
+      "priceBottle": 42,
       "names": {
-        "en": "Sorso Antico, 2022",
-        "nl": "Sorso Antico",
-        "it": "Sorso Antico"
+        "en": "Sorso Antico, 2022, aglianico, natalino del prete (Nat.)",
+        "nl": "Sorso Antico, 2022, aglianico, natalino del prete (Natur.)",
+        "it": "Sorso Antico, 2022, aglianico, natalino del prete (Natur.)"
       }
     },
     {
       "id": "le_canon_rouge",
       "category": "red",
-      "name": "Le Canon Rouge",
+      "name": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (nat.)",
       "price": 45,
       "priceBottle": 45,
       "names": {
-        "en": "Le Canon Rouge",
-        "nl": "Le Canon Rouge",
-        "it": "Le Canon Rouge"
+        "en": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (nat.)",
+        "nl": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (natur.)",
+        "it": "Le Canon Rouge, 2022, greanche/syrah, la grande colline (natur.)"
       }
     },
     {
       "id": "bandita",
       "category": "red",
-      "name": "Bandita",
-      "price": 50,
-      "priceBottle": 50,
+      "name": "girotondo, 2023, san giovese, I forestieri (nat.)",
+      "price": 40,
+      "priceBottle": 40,
       "names": {
-        "en": "Bandita",
-        "nl": "Bandita",
-        "it": "Bandita"
-      }
+        "en": "girotondo, 2023, san giovese, I forestieri (nat.)",
+        "nl": "girotondo, 2023, san giovese, I forestieri (natur.)",
+        "it": "girotondo, 2023, san giovese, I forestieri (natur.)"
+      },
+      "priceGlass": 8
     },
     {
       "id": "concerto_de_venise",
       "category": "red",
-      "name": "Concerto de Venise",
+      "name": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot (nat.)",
       "price": 90,
       "priceBottle": 90,
       "names": {
-        "en": "Concerto de Venise",
-        "nl": "Concerto de Venise",
-        "it": "Concerto de Venise"
+        "en": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot (nat.)",
+        "nl": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot",
+        "it": "Concerto de Venise, 2020, Cabernet franc, jean-pierre robinot"
       }
     },
     {
       "id": "concerto_montreal",
       "category": "red",
-      "name": "Concerto Montreal La Nuit",
+      "name": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot (nat)",
       "price": 95,
       "priceBottle": 95,
       "names": {
-        "en": "Concerto Montreal La Nuit",
-        "nl": "Concerto Montreal La Nuit",
-        "it": "Concerto Montreal La Nuit"
+        "en": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot (nat)",
+        "nl": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot",
+        "it": "Concerto Montreal La Nuit, 2022, Cabernet franc, jean-pierre robinot"
       }
     },
     {
       "id": "nu_litr_orange",
       "category": "orange",
-      "name": "Nù Litr - Orange (1L)",
-      "price": 50,
+      "name": "ribolla gialla, 2019, villa rubini (nat.)",
+      "price": 40,
       "priceGlass": 8,
-      "priceBottle": 50,
+      "priceBottle": 40,
       "names": {
-        "en": "Nù Litr - Orange (1L)",
-        "nl": "Nù Litr - Orange (1L)",
-        "it": "Nù Litr - Orange (1L)"
+        "en": "ribolla gialla, 2019, villa rubini (nat.)",
+        "nl": "ribolla gialla, 2019, villa rubini (nat.)",
+        "it": "ribolla gialla, 2019, villa rubini (nat.)"
       }
     },
     {
       "id": "ex_alba",
       "category": "orange",
-      "name": "Ex Alba",
+      "name": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
       "price": 50,
       "priceBottle": 50,
       "names": {
-        "en": "Ex Alba",
-        "nl": "Ex Alba",
-        "it": "Ex Alba"
+        "en": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
+        "nl": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)",
+        "it": "Ex Alba, 2023, trebbiano, podere pradarolo (nat.)"
       }
     },
     {
       "id": "pantun_bianco",
       "category": "white",
-      "name": "Pantun Bianco",
+      "name": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
       "price": 35,
       "priceGlass": 7.5,
       "priceBottle": 35,
       "names": {
-        "en": "Pantun Bianco",
-        "nl": "Pantun Bianco",
-        "it": "Pantun Bianco"
+        "en": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
+        "nl": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)",
+        "it": "Pantun Bianco, 2022, verdeca/greco bianco, cantine pantun (nat.)"
       }
     },
     {
       "id": "emagliole",
       "category": "white",
-      "name": "'E Magliole",
-      "price": 35,
+      "name": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
+      "price": 37.5,
       "priceGlass": 7.5,
-      "priceBottle": 35,
+      "priceBottle": 37.5,
       "names": {
-        "en": "'E Magliole",
-        "nl": "'E Magliole",
-        "it": "'E Magliole"
+        "en": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
+        "nl": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)",
+        "it": "Adrio, 2025, trebbiano d'abruzzo, Contucci ponno (con.)"
       }
     },
     {
       "id": "nu_litr_white",
       "category": "white",
-      "name": "Nù Litr - White (1L)",
-      "price": 50,
-      "priceGlass": 8,
-      "priceBottle": 50,
+      "name": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
+      "price": 42,
+      "priceGlass": 8.5,
+      "priceBottle": 42,
       "names": {
-        "en": "Nù Litr - White (1L)",
-        "nl": "Nù Litr - Wit (1L)",
-        "it": "Nù Litr - Bianco (1L)"
+        "en": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
+        "nl": "Come d'incanto, blanc de noir, cantine carpentiere (con.)",
+        "it": "Come d'incanto, blanc de noir, cantine carpentiere (con.)"
       }
     },
     {
       "id": "derthona",
       "category": "white",
-      "name": "Derthona",
-      "price": 50,
-      "priceBottle": 50,
+      "name": "Derthona, 2022, timorasso, valli unite (nat.)",
+      "price": 51,
+      "priceBottle": 51,
       "names": {
-        "en": "Derthona",
-        "nl": "Derthona",
-        "it": "Derthona"
+        "en": "Derthona, 2022, timorasso, valli unite (nat.)",
+        "nl": "Derthona, 2022, timorasso, valli unite (nat.)",
+        "it": "Derthona, 2022, timorasso, valli unite (nat.)"
       }
     },
     {
       "id": "chakra_essenza",
       "category": "white",
-      "name": "Chakra Essenza",
-      "price": 65,
-      "priceBottle": 65,
+      "name": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
+      "price": 62,
+      "priceBottle": 62,
       "names": {
-        "en": "Chakra Essenza",
-        "nl": "Chakra Essenza",
-        "it": "Chakra Essenza"
+        "en": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
+        "nl": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)",
+        "it": "solfare, 2024, grillo/cataratto, giuseppe cipolla (nat.)"
       }
     },
     {
       "id": "cuvee_bistrologie",
       "category": "white",
-      "name": "Cuvée Bistrologie",
+      "name": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
       "price": 85,
       "priceBottle": 85,
       "names": {
-        "en": "Cuvée Bistrologie",
-        "nl": "Cuvée Bistrologie",
-        "it": "Cuvée Bistrologie"
+        "en": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
+        "nl": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)",
+        "it": "lumiere de silex, 2023, chenin blanc, jean-pierre robinot (nat.)"
       }
     },
     {
       "id": "charme",
       "category": "white",
-      "name": "Charme",
-      "price": 95,
-      "priceBottle": 95,
+      "name": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
+      "price": 85,
+      "priceBottle": 85,
       "names": {
-        "en": "Charme",
-        "nl": "Charme",
-        "it": "Charme"
+        "en": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
+        "nl": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)",
+        "it": "Charme, 2022, chenin blanc, jean-pierre robinot (nat.)"
       }
     },
     {
       "id": "ancestrale",
       "category": "sparkling",
-      "name": "Ancestrale",
+      "name": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "Ancestrale",
-        "nl": "Ancestrale",
-        "it": "Ancestrale"
+        "en": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
+        "nl": "Filari Ginevra, 2024, glera, alberto lot (nat.)",
+        "it": "Filari Ginevra, 2024, glera, alberto lot (nat.)"
       }
     },
     {
       "id": "chakra_blu",
       "category": "sparkling",
-      "name": "Chakra Blu",
-      "price": 50,
-      "priceBottle": 50,
+      "name": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
+      "price": 75,
+      "priceBottle": 75,
       "names": {
-        "en": "Chakra Blu",
-        "nl": "Chakra Blu",
-        "it": "Chakra Blu"
+        "en": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
+        "nl": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)",
+        "it": "sansannée metodo classico, pinot nero/chardonnay,  marcalberto (con.)"
       }
     },
     {
       "id": "rosatea",
       "category": "rose",
-      "name": "Rosatea",
+      "name": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "Rosatea",
-        "nl": "Rosatea",
-        "it": "Rosatea"
+        "en": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
+        "nl": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)",
+        "it": "Ramato sauvage, 2024, pinot grigio, villa rubini (nat.)"
       }
     },
     {
       "id": "vin_rose",
       "category": "rose",
-      "name": "Vin Rosé",
+      "name": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
       "price": 45,
       "priceBottle": 45,
       "names": {
-        "en": "Vin Rosé",
-        "nl": "Vin Rosé",
-        "it": "Vin Rosé"
+        "en": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
+        "nl": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)",
+        "it": "Vin Rosé, 2023, cot/gamay/pineau d'aunis, clos du tue-boeuf (nat.)"
       }
     },
     {
