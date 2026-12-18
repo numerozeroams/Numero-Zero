@@ -14,10 +14,10 @@
     {
       "id": "print_starters_2",
       "category": "starters",
-      "name": "Worst, kastanjes, aardappelschuim, granaatappel",
+      "name": "Sausage, chestnuts, potatoes, pomegranate ",
       "price": 16,
       "names": {
-        "en": "Worst, kastanjes, aardappelschuim, granaatappel",
+        "en": "Sausage, chestnuts, potatoes, pomegranate ",
         "nl": "Worst, kastanjes, aardappelschuim, granaatappel",
         "it": "Salsiccia, castagne, schiuma di patate, melagrana"
       }
@@ -25,12 +25,12 @@
     {
       "id": "print_starters_3",
       "category": "starters",
-      "name": "Kingfish ceviche, ravioli met koolrabi, groene appel, komkommer",
+      "name": "Amberjack ceviche, kohlrabi ravioli, green apple, cucumber",
       "price": 17,
       "names": {
-        "en": "Kingfish ceviche, ravioli met koolrabi, groene appel, komkommer",
-        "nl": "Kingfish-ceviche, ravioli met koolrabi, groene appel, komkommer",
-        "it": "Ceviche di ricciola, ravioli di cavolo rapa, mela verde, cetriolo"
+        "en": "Amberjack ceviche, kohlrabi ravioli, green apple, cucumber",
+        "nl": "Kingfish-ceviche, koolrabi ravioli, groene appel, komkommer",
+        "it": "Ceviche di ricciola, ravioli di kohlrabi, mela verde, cetriolo"
       }
     },
     {
@@ -52,27 +52,27 @@
       "names": {
         "en": "Mezze maniche, shiitake carbonara",
         "nl": "Mezze maniche, shiitake carbonara",
-        "it": "Mezze maniche, carbonara di shiitake"
+        "it": "Mezze maniche, carbonara con shiitake"
       }
     },
     {
       "id": "print_secondi_2",
       "category": "secondi",
-      "name": "Paccheri, kingfish boter, pijnboompittenolie, kappertjes",
+      "name": "Paccheri, Amberjack butter, pinenuts oil, capers, coffee",
       "price": 20,
       "names": {
-        "en": "Paccheri, kingfish boter, pijnboompittenolie, kappertjes",
-        "nl": "Paccheri, kingfishboter, pijnboompittenolie, kappertjes",
-        "it": "Paccheri, burro di ricciola, olio di pinoli, capperi"
+        "en": "Paccheri, Amberjack butter, pinenuts oil, capers, coffee",
+        "nl": "Paccheri, kingfishboter, pijnboompittenolie, kappertjes, koffie",
+        "it": "Paccheri, burro di ricciola, olio di pinoli, capperi, caffe"
       }
     },
     {
       "id": "print_secondi_3",
       "category": "secondi",
-      "name": "Gestoofde kalfswang, aardappelpuree",
+      "name": "Braised veal cheeck, potato pure",
       "price": 25,
       "names": {
-        "en": "Gestoofde kalfswang, aardappelpuree",
+        "en": "Braised veal cheeck, potato pure",
         "nl": "Gestoofde kalfswang, aardappelpuree",
         "it": "Guancia di vitello brasata, purè di patate"
       }
@@ -80,10 +80,10 @@
     {
       "id": "print_secondi_4",
       "category": "secondi",
-      "name": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
+      "name": "Fondant celeriac, hazelnuts, beurre blanc, celery salad",
       "price": 21,
       "names": {
-        "en": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
+        "en": "Fondant celeriac, hazelnuts, beurre blanc, celery salad",
         "nl": "Fondant knolselderij, hazelnoten, beurre blanc, selderijsalade",
         "it": "Fondant di sedano rapa, nocciole, beurre blanc, insalata di sedano"
       }
@@ -91,32 +91,32 @@
     {
       "id": "print_dessert_1",
       "category": "dessert",
-      "name": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
+      "name": "Dark chocolate crèmeux, olive oil, fleur de sal, focaccia",
       "price": 6,
       "names": {
-        "en": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
+        "en": "Dark chocolate crèmeux, olive oil, fleur de sal, focaccia",
         "nl": "Crèmeux van pure chocolade, olijfolie, fleur de sal, focaccia",
-        "it": "Crémeux di cioccolato fondente, olio d'oliva, fleur de sel, focaccia"
+        "it": "Crémeux al cioccolato fondente, olio d'oliva, fleur de sel, focaccia"
       }
     },
     {
       "id": "print_dessert_2",
       "category": "dessert",
-      "name": "Tirami-nieuw",
+      "name": "Tirami-new",
       "price": 11,
       "names": {
-        "en": "Tirami-nieuw",
-        "nl": "Tirami-nieuw",
-        "it": "Tirami-nuovo"
+        "en": "Tirami-new",
+        "nl": "Tirami-new",
+        "it": "Tirami-new"
       }
     },
     {
       "id": "print_dessert_3",
       "category": "dessert",
-      "name": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
+      "name": "Blood orange sorbet, saffron, almonds, candied pumpkin",
       "price": 13,
       "names": {
-        "en": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
+        "en": "Blood orange sorbet, saffron, almonds, candied pumpkin",
         "nl": "Bloedsinaasappel sorbet, saffraan, amandelen, gekonfijte pompoen",
         "it": "Sorbetto all'arancia rossa, zafferano, mandorle, zucca candita"
       }
