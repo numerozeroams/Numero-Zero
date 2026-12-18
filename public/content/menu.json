@@ -179,12 +179,12 @@
     {
       "id": "print_beers_1",
       "category": "beers",
-      "name": "Local",
+      "name": "Local beer",
       "price": 4.5,
       "names": {
-        "en": "Local",
-        "nl": "Lokaal",
-        "it": "Locale"
+        "en": "Local beer",
+        "nl": "Lokaal bier",
+        "it": "Birra locale"
       }
     },
     {
@@ -289,38 +289,38 @@
     {
       "id": "thorc",
       "category": "red",
-      "name": "Thorc",
-      "price": 35,
-      "priceGlass": 7.5,
-      "priceBottle": 35,
+      "name": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CONV.)",
+      "price": 38,
+      "priceGlass": 8,
+      "priceBottle": 38,
       "names": {
-        "en": "Thorc",
-        "nl": "Thorc",
-        "it": "Thorc"
+        "en": "Colle dei Grillai, 2022, Merlot/N. di Troia, Cantine Carpentiere (CONV.)",
+        "nl": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)",
+        "it": "Colle dei Grillai, 2022, Catine Carpentiere (CONV.)"
       }
     },
     {
       "id": "pantun_rosso",
       "category": "red",
-      "name": "Pantun Rosso",
-      "price": 35,
-      "priceGlass": 7.5,
-      "priceBottle": 35,
+      "name": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)",
+      "price": 38,
+      "priceGlass": 8,
+      "priceBottle": 3538,
       "names": {
-        "en": "Pantun Rosso",
-        "nl": "Pantun Rosso",
-        "it": "Pantun Rosso"
+        "en": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)",
+        "nl": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)",
+        "it": "Pantun Rosso, 2020, Cantine Pantun (NATUR.)"
       }
     },
     {
       "id": "sorso_antico",
       "category": "red",
-      "name": "Sorso Antico",
+      "name": "Sorso Antico, 2022",
       "price": 40,
       "priceGlass": 8,
       "priceBottle": 40,
       "names": {
-        "en": "Sorso Antico",
+        "en": "Sorso Antico, 2022",
         "nl": "Sorso Antico",
         "it": "Sorso Antico"
       }
