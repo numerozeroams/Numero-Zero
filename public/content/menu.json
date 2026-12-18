@@ -534,6 +534,27 @@
         "nl": "Vin Rosé",
         "it": "Vin Rosé"
       }
+    },
+    {
+      "id": "item_1797555685331",
+      "name": "Babá al rum, vanilla ice cream",
+      "names": {
+        "en": "Babá al rum, vanilla ice cream",
+        "nl": "Babá met rhum, vanilleijs",
+        "it": "Babá al rum, gelato alla vaniglia"
+      },
+      "category": "dessert",
+      "price": 9,
+      "description": {
+        "en": "",
+        "nl": "",
+        "it": ""
+      },
+      "specs": {
+        "en": "",
+        "nl": "",
+        "it": ""
+      }
     }
   ]
 }
